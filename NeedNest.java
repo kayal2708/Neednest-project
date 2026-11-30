@@ -7,7 +7,7 @@ public class NeedNest {
 
     static String url = "jdbc:mysql://localhost:3306/neednest";
     static String user = "root";
-    static String password = "Kayal@2007";
+    static String password = "**********";
 
     static Connection connect() throws SQLException {
         return DriverManager.getConnection(url, user, password);
